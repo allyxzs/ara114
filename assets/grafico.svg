@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+  <rect width="820" height="360" rx="24" fill="#0b1220"/>
+  <text x="48" y="58" fill="#f1f5f9" font-size="26" font-weight="bold" font-family="sans-serif">ARA 114 · Banco de Dados Essencial</text>
+  <text x="48" y="86" fill="#7dd3fc" font-size="15" font-family="sans-serif">produtos por categoria — um GROUP BY desenhado</text>
+  <text x="48" y="142" fill="#cbd5e1" font-size="16" font-family="sans-serif">arte</text><rect x="260" y="120" width="430" height="30" rx="15" fill="#38bdf8"/><text x="702" y="142" fill="#f1f5f9" font-size="18" font-weight="bold" font-family="sans-serif">4</text>
+  <text x="48" y="206" fill="#cbd5e1" font-size="16" font-family="sans-serif">escritório</text><rect x="260" y="184" width="430" height="30" rx="15" fill="#818cf8"/><text x="702" y="206" fill="#f1f5f9" font-size="18" font-weight="bold" font-family="sans-serif">4</text>
+  <text x="48" y="270" fill="#cbd5e1" font-size="16" font-family="sans-serif">papelaria</text><rect x="260" y="248" width="430" height="30" rx="15" fill="#2dd4bf"/><text x="702" y="270" fill="#f1f5f9" font-size="18" font-weight="bold" font-family="sans-serif">4</text>
+</svg>
