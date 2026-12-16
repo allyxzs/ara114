@@ -1,0 +1,10 @@
+{
+  "tabela": "produtos",
+  "colunas": ["nome", "preco", "estoque"],
+  "filtros": [
+    { "coluna": "categoria", "operador": "=", "valor": "arte" },
+    { "coluna": "preco", "operador": "<=", "valor": 30 }
+  ],
+  "ordenar": { "coluna": "preco", "direcao": "desc" },
+  "limite": 5
+}
